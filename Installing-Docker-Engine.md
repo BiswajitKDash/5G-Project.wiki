@@ -36,6 +36,8 @@ It’s OK if `apt-get` reports that none of these packages are installed.
 
 The contents of `/var/lib/docker/`, including images, containers, volumes, and networks, are preserved. If you do not need to save your existing data and want to start with a clean installation, refer to the **Uninstall Docker Engine Section** at the bottom of this page.
 
+***
+
 # Installation Methods
 
 There are different ways to install Docker: 
@@ -82,12 +84,31 @@ $ `apt-cache madison docker-ce`
 
 * b. Install a specific version using the version string from the second column, for example, 5:18.09.1~3-0~ubuntu-xenial.
 
-$ ` sudo apt-get install docker-ce=<VERSION_STRING> docker-ce-cli=<VERSION_STRING> containerd.io`
+$ `sudo apt-get install docker-ce=<VERSION_STRING> docker-ce-cli=<VERSION_STRING> containerd.io`
+
+For example,
+
+$ `sudo apt-get install docker-ce=5:18.09.1~3-0~ubuntu-xenial docker-ce-cli=5:18.09.1"~"3-0"~"ubuntu-xenial containerd.io`
 
 3. Verify that Docker Engine is installed correctly by running the `hello-world` image.
 
-$ ` sudo docker run hello-world`
+$ `sudo docker run hello-world`
 
 This command downloads a test image and runs it in a container. When the container runs, it prints a message and exits. The message can be like below.
 ![image](https://user-images.githubusercontent.com/99684438/153953854-42380147-4169-4589-938e-053d8743a0ee.png)
+
+***
+## Uninstall Docker Engine
+
+1. Uninstall the Docker Engine, CLI, and Containerd packages:
+
+$ `sudo apt-get purge docker-ce docker-ce-cli containerd.io`
+
+2. Images, containers, volumes, or customized configuration files on your host are not automatically removed. To delete all images, containers, and volumes:
+
+$ `sudo rm -rf /var/lib/docker`
+
+$ `sudo rm -rf /var/lib/containerd`
+
+You must delete any edited configuration files manually.
 
