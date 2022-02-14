@@ -17,9 +17,9 @@ To install Docker Engine, you need the 64-bit version of one of these Ubuntu ver
 
 ## Uninstall Old Versions
 
-_**If you have an older version installed on your machine, then follow the below steps otherwise ignore it.**_
+_**If you have an older version installed on your machine, then follow the below steps otherwise ignore them and go directly to the [Installation Methods](https://github.com/BiswajitKDash/5G-Project/wiki/Installing-Docker-Engine#installation-methods) section.**_
 
-Check if there is a Docker engine installed on your machine by using the below command in the terminal (Everytime, copy the code excluding "$" sign):
+Check if there is a Docker engine installed on your machine by using the below command in the terminal (every time, copy the code excluding the "$" sign):
 
  $ `docker`
 
