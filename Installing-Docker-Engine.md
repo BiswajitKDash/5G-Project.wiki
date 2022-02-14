@@ -37,7 +37,7 @@ $ ` sudo apt-get remove docker docker-engine docker.io containerd runc`
 
 It’s OK if `apt-get` reports that none of these packages are installed.
 
-The contents of `/var/lib/docker/`, including images, containers, volumes, and networks, are preserved. If you do not need to save your existing data and want to start with a clean installation, refer to the **[Uninstall Docker Engine Section]**(https://github.com/BiswajitKDash/5G-Project/wiki/Installing-Docker-Engine#uninstall-docker-engine) at the bottom of this page.
+The contents of `/var/lib/docker/`, including images, containers, volumes, and networks, are preserved. If you do not need to save your existing data and want to start with a clean installation, refer to the [Uninstall Docker Engine Section](https://github.com/BiswajitKDash/5G-Project/wiki/Installing-Docker-Engine#uninstall-docker-engine) at the bottom of this page.
 
 ***
 
