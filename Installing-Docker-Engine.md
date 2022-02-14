@@ -21,7 +21,7 @@ _**If you have an older version installed on your machine, then follow the below
 
 Check if there is a Docker engine installed on your machine by using the below command in the terminal:
 
- $`docker`
+ $`$ docker`
 
 
 
