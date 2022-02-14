@@ -3,3 +3,12 @@
 ***
 
 #  Prerequisites
+
+## OS requirements
+To install Docker Engine, you need the 64-bit version of one of these Ubuntu versions:
+* Ubuntu Impish 21.10
+* Ubuntu Hirsute 21.04
+* Ubuntu Focal 20.04 (LTS)
+* Ubuntu Bionic 18.04 (LTS)
+
+I am using Ubuntu Bionic 18.04 (LTS), but actually the next update of Bionic 18.04 (LTS) (Ubuntu 18.04.6 LTS (Bionic Beaver)).
