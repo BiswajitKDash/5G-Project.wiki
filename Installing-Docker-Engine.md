@@ -84,7 +84,10 @@ $ `apt-cache madison docker-ce`
 
 $ ` sudo apt-get install docker-ce=<VERSION_STRING> docker-ce-cli=<VERSION_STRING> containerd.io`
 
-1. Verify that Docker Engine is installed correctly by running the `hello-world` image.
+3. Verify that Docker Engine is installed correctly by running the `hello-world` image.
 
 $ ` sudo docker run hello-world`
+
+This command downloads a test image and runs it in a container. When the container runs, it prints a message and exits. The message can be like below.
+![image](https://user-images.githubusercontent.com/99684438/153953854-42380147-4169-4589-938e-053d8743a0ee.png)
 
