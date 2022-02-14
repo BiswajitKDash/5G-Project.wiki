@@ -28,6 +28,11 @@ If no Docker engine is installed, then it will show the below message:
 If there is anything installed, it will show something below:
 ![image](https://user-images.githubusercontent.com/99684438/153947991-5fd337fa-5416-495b-a2e4-45ce8707a60b.png)
 
+Older versions of Docker were called docker, docker.io, or docker-engine. If installed, uninstall using the following command:
 
+$` sudo apt-get remove docker docker-engine docker.io containerd runc` 
 
+It’s OK if `apt-get` reports that none of these packages are installed.
+
+The contents of `/var/lib/docker/`, including images, containers, volumes, and networks, are preserved. If you do not need to save your existing data and want to start with a clean installation, refer to the **Uninstall Docker Engine Section** at the bottom of this page.
 
