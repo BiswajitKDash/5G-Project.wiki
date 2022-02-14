@@ -19,9 +19,9 @@ To install Docker Engine, you need the 64-bit version of one of these Ubuntu ver
 
 _**If you have an older version installed on your machine, then follow the below steps otherwise ignore it.**_
 
-Check if there is a Docker engine installed on your machine by using the below command in the terminal:
+Check if there is a Docker engine installed on your machine by using the below command in the terminal (Everytime, copy the code excluding "$" sign):
 
- $`docker`
+ $ `docker`
 
 If no Docker engine is installed, then it will show the below message:
 
@@ -30,9 +30,35 @@ If there is anything installed, it will show something below:
 
 Older versions of Docker were called docker, docker.io, or docker-engine. If installed, uninstall using the following command:
 
-$` sudo apt-get remove docker docker-engine docker.io containerd runc` 
+$ ` sudo apt-get remove docker docker-engine docker.io containerd runc` 
 
 It’s OK if `apt-get` reports that none of these packages are installed.
 
 The contents of `/var/lib/docker/`, including images, containers, volumes, and networks, are preserved. If you do not need to save your existing data and want to start with a clean installation, refer to the **Uninstall Docker Engine Section** at the bottom of this page.
 
+# Installation Methods
+
+There are different ways to install Docker: 
+* Most users set up Docker’s repositories and install from them, for ease of installation and upgrade tasks. This is the recommended approach.
+* Some users download the DEB package and install it manually and manage upgrades completely manually. This is useful in situations such as installing Docker on air-gapped systems with no access to the internet.
+
+Here I am using the first approach, one can also try the second one. The details of the second approach can be found under **Install from a package** section here: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/#installation-methods)
+
+
+## Install using the repository
+
+Before you install Docker Engine for the first time on a new host machine, you need to set up the Docker repository. Afterward, you can install and update Docker from the repository.
+
+### Set up the repository
+Follow the below steps.
+1. Update the `apt` package index and install packages to allow `apt`to use a repository over HTTPS:
+
+$ `sudo apt-get update`
+
+$ `apt-get install ca-certificates curl gnupg lsb-release`
+
+2. Add Docker’s official GPG key:
+
+$ `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg`
+
+3. Use the following command to set up the **stable **repository. To add the **nightly **or **test **repository, add the word `nightly` or `test` (or both) after the word `stable` in the commands below. [Learn about nightly and test channels](https://docs.docker.com/engine/install/).
