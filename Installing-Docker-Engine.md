@@ -88,7 +88,7 @@ $ `sudo apt-get install docker-ce=<VERSION_STRING> docker-ce-cli=<VERSION_STRING
 
 For example,
 
-$ `sudo apt-get install docker-ce=5:18.09.1~3-0~ubuntu-xenial docker-ce-cli=5:18.09.1"~"3-0"~"ubuntu-xenial containerd.io`
+$ `sudo apt-get install docker-ce=5:18.09.1~3-0~ubuntu-xenial docker-ce-cli=5:18.09.1~3-0~ubuntu-xenial containerd.io`
 
 3. Verify that Docker Engine is installed correctly by running the `hello-world` image.
 
