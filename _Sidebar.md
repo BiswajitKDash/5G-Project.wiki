@@ -5,3 +5,4 @@
 **5G Network Breif**
 
 * [Basic Architecture](https://github.com/BiswajitKDash/5G-Project/wiki/A-Brief-Note-on-5G-Mobile-Networks#basic-architecture)
+* [Deployment Opti](https://github.com/BiswajitKDash/5G-Project/wiki/A-Brief-Note-on-5G-Mobile-Networks#deployment-options)
