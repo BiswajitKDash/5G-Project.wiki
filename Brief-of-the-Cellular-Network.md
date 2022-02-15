@@ -1,0 +1,1 @@
+I will take a very brief note on cellular network, particularly on RAN, and CORE network of 4G and 5G.
