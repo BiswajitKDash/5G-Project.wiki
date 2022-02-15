@@ -12,7 +12,7 @@ Most of the information is taken from [**5G Mobile Networks: A Systems Approach,
 
 Two main subsystems: 
 * The Radio Access Network (RAN)  
-* The Mobile Core. 
+* The Mobile Core
 
 The _RAN_ manages the radio spectrum, making sure it is used efficiently and meets the quality-of-service requirements of every user.
 
@@ -107,3 +107,18 @@ The third group includes the one component that runs in **the User Plane (UP)**:
 The first and third groups are best viewed as a straightforward refactoring of 4G’s EPC, while the second group—despite the gratuitous introduction of new terminology—is 3GPP’s way of pointing to a cloud native solution as the desired end-state for the Mobile Core.
 
 _**The main takeaway is that we can conceptualize the Mobile Core as a graph of services. this called a Service Graph or Service Chain, the latter being more prevalent in NFV-oriented documents. Another term, Service Mesh, has taken on a rather specific meaning in cloud native terminology.**_
+
+***
+
+## Deployment Options
+
+3GPP officially spells out multiple deployment options, which can be summarized as follows.
+- Standalone 4G / Stand-Alone 5G
+- Non-Standalone (4G+5G RAN) over 4G’s EPC
+- Non-Standalone (4G+5G RAN) over 5G’s NG-Core
+
+The second of the three options, which is generally referred to as “NSA“, involves 5G base stations being deployed alongside the existing 4G base stations in a given geography to provide a data-rate and capacity boost. In NSA, control plane traffic between the user equipment and the 4G Mobile Core utilizes (i.e., is forwarded through) 4G base stations, and the 5G base stations are used only to carry user traffic.
+
+![image](https://user-images.githubusercontent.com/99684438/154150031-4893340b-bbe8-4331-bb8f-40fec8449ab7.png)
+
+Figure. NSA and SA options for 5G deployment.
