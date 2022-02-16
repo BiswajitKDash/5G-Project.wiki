@@ -1,0 +1,1 @@
+**In this page, we will talk about the RAN’s Internal Structure and how the RAN is transferring to 5G.**
