@@ -5,6 +5,10 @@
 **5G Networks Brief**
 
 * [Basic Architecture](https://github.com/BiswajitKDash/5G-Project/wiki/Basic-Architecture-of-Mobile-Networks)
+* [RAN's Internal Structure](https://github.com/BiswajitKDash/5G-Project/wiki/RAN%E2%80%99s-Internal-Structure)
+
+
+
 
 **Docker Engine Installation**
 * [Installing Docker Engine](https://github.com/BiswajitKDash/5G-Project/wiki/Installing-Docker-Engine)
