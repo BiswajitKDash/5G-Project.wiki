@@ -29,3 +29,15 @@ Figure 3. Control Plane elements of the User Plane implemented as Control Applic
 
 ## Multi-Cloud
 
+******Details can be read from [Multi-Cloud](https://5g.systemsapproach.org/disaggregate.html#multi-cloud)******
+
+- different functions can be placed in different physical locations. This allows for simpler (less expensive) hardware in remote locations, where there are often space, power, and cooling constraints.
+- distributing the more centralized elements across multiple clouds, including large datacenters.
+- Figure 4 shows the resulting multi-cloud realization of the Mobile Core
+
+![image](https://user-images.githubusercontent.com/99684438/154364322-fe3ccb4f-850a-4f03-8c67-1044e0867242.png)
+
+Figure 4. Multi-Cloud implementation, with MME, HSS, PCRF and Control Plane elements of the PGW and SGW running in a centralized cloud.
+
+- user plane at the edge of the network (e.g., in the Central Office) and move control plane to a centralized cloud. (**PDCP-U renamed as the CU-U**)
+- _**Why we need this?**_ Just like the DU and RU, the Edge Cloud likely has limited resources. If we want room to run new edge services there, it helps to move any components that need not be local to a larger facility with more abundant resources. Centralization also facilitates collecting and analyzing data across multiple edge locations, which is harder to do if that information is distributed over multiple sites._ Another reason_ worth calling out is that it lowers the barrier for anyone (not just the companies that own and operate the RAN infrastructure) to offer mobile services to customers. These entities are called _**MVNOs (Mobile Virtual Network Operators)**_ and one clean way to engineer an MVNO is to run your own Mobile Core in a cloud of your choosing.
