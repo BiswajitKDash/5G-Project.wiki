@@ -1,4 +1,5 @@
 # Advanced Capabilities: RAN 
+********Details can be read from [Advanced Capabilities](https://5g.systemsapproach.org/disaggregate.html#)********
 
 ## Optimized Data Plane
 
@@ -41,3 +42,21 @@ Figure 4. Multi-Cloud implementation, with MME, HSS, PCRF and Control Plane elem
 
 - user plane at the edge of the network (e.g., in the Central Office) and move control plane to a centralized cloud. (**PDCP-U renamed as the CU-U**)
 - _**Why we need this?**_ Just like the DU and RU, the Edge Cloud likely has limited resources. If we want room to run new edge services there, it helps to move any components that need not be local to a larger facility with more abundant resources. Centralization also facilitates collecting and analyzing data across multiple edge locations, which is harder to do if that information is distributed over multiple sites._ Another reason_ worth calling out is that it lowers the barrier for anyone (not just the companies that own and operate the RAN infrastructure) to offer mobile services to customers. These entities are called _**MVNOs (Mobile Virtual Network Operators)**_ and one clean way to engineer an MVNO is to run your own Mobile Core in a cloud of your choosing.
+
+_**Keeping the user plane elements of the mobile core at the edge makes it possible to “break out” local traffic without having to traverse a “hairpin” route that goes through a central site. This has the potential to dramatically reduce latency for any edge-hosted services.**_
+
+***
+
+## Network Slicing
+
+- _**One of the most compelling value propositions of 5G is the ability to differentiate the level of service offered to different applications and customers.**_ Differentiation, of course, is key to being able to charge some customers more than others. It is also necessary to support applications with widely varying requirements. For example, streaming video requires high bandwidth but can tolerate larger latencies, while IoT has minimal bandwidth needs but sometimes requires extremely low and predictable latencies, and entails connecting a massively scalable number of devices.
+
+- The mechanism that supports this sort of differentiation is called network slicing, and it fundamentally comes down to scheduling, both in the **RAN (deciding which segments to transmit)** and in the **Mobile Core** (scaling microservice instances and placing those instances on the available servers).
+
+- A network slice is a realization of the QoS Class Identifier (QCI) discussed earlier. 3GPP specifies a standard set of network slices, called Standardized Slice Type (SST) values. For example, SST 1 corresponds to mobile broadband, SST 2 corresponds to Ultra-Reliable Low Latency Communications, SST 3 corresponds to Massive IoT, and so on. It is also possible to extend this standard set with additional slice behaviors, as well as define multiple slices for each SST (e.g., to further differentiate subscribers based on priority).
+
+### RAN Slicing
+
+___**(A brief look back: [Read Chapter 2: Radio Transmission](https://5g.systemsapproach.org/primer.html#)**___
+
+___**The transmitter must receive feedback from every receiver to judge how to best utilize the wireless medium on their behalf. 3GPP specifies a Channel Quality Indicator (CQI) for this purpose, where in practice the receiver sends a CQI status report to the base station periodically (e.g., every millisecond in LTE). These CQI messages report the observed signal-to-noise ratio, which impacts the receiver’s ability to recover the data bits. The base station then uses this information to adapt how it allocates the available radio spectrum to the subscribers it is serving, as well as which coding and modulation scheme to employ. All of these decisions are made by the scheduler.)**___
