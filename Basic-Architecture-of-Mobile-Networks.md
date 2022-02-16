@@ -23,7 +23,7 @@ The _Mobile Core_ is a bundle of functionality (as opposed to a device) that ser
 * Tracks user mobility to ensure uninterrupted service.
 * Tracks subscriber usage for billing and charging.
 
-![image](https://user-images.githubusercontent.com/99684438/154143067-e7ce60b5-d75b-4653-a694-4f081200f40c.png)
+![image](https://user-images.githubusercontent.com/99684438/154325585-b1934eb7-f4ba-4903-81c5-45eabe4397b9.png)
 
 Figure. Cellular networks consists of a Radio Access Network (RAN) and a Mobile Core.
 
@@ -31,7 +31,7 @@ Figure. Cellular networks consists of a Radio Access Network (RAN) and a Mobile 
 - Base station has an analog component (depicted by an antenna) and a digital component (depicted by a processor pair).
 - The Mobile Core is partitioned into a Control Plane and User Plane.
 
-![image](https://user-images.githubusercontent.com/99684438/154143775-694c9833-95e2-4428-b0d5-5e38194c787c.png)
+![image](https://user-images.githubusercontent.com/99684438/154325702-2266cded-6e5f-4747-a70d-6d0ab6e50b43.png)
 
 Figure. Mobile Core divided into a Control Plan and a User Plane, an architectural feature known as CUPS: Control and User Plane Separation
 
@@ -49,7 +49,7 @@ SCTP (Stream Control Transport Protocol) is an alternative reliable transport to
 
 GTP (a nested acronym corresponding to (General Packet Radio Service) Tunneling Protocol) is a 3GPP-specific tunneling protocol designed to run over UDP.
 
-![image](https://user-images.githubusercontent.com/99684438/154144802-ffaedad9-2fca-42a0-9b68-c40a3164399c.png)
+![image](https://user-images.githubusercontent.com/99684438/154325853-7a76bc4b-2769-4006-848e-f562157e1f53.png)
 
 - The connectivity between the RAN and the Mobile Core is IP-based.
 - Fifth, each base station coordinates UE handovers with neighboring base stations, using direct station-to-station links.
@@ -67,7 +67,7 @@ _**The main takeaway is that the base station can be viewed as a specialized for
 
 4G core-Evolved Packet Core (EPC), consists of five main components, the first three of which run in the Control Plane (CP) and the second two of which run in the User Plane (UP).
 
-![image](https://user-images.githubusercontent.com/99684438/154146106-ed950b65-8150-4fe5-8e90-af27e1ef326f.png)
+![image](https://user-images.githubusercontent.com/99684438/154325965-cfa8fb07-7d4c-44f4-9a0f-62d01fcf9338.png)
 
 Figure. 4G Mobile Core (Evolved Packet Core).
 
@@ -84,7 +84,7 @@ _**Although specified as distinct components, in practice the SGW (RAN-facing) a
 - A microservices architecture is a type of application architecture where the application is developed as a collection of services.
 - 5G Microservices Architecture will allow the developers to break down the complexity of the 5G ecosystem. The resulting independent components can be developed and implemented individually without mutual interference.
 
-![image](https://user-images.githubusercontent.com/99684438/154148134-c7670fa6-d313-4d7f-bf0f-8e21972cc9ea.png)
+![image](https://user-images.githubusercontent.com/99684438/154326029-243cb18f-d638-4f6f-9fc9-b086d3b92e9a.png)
 
 Figure. 5G Mobile Core (NG-Core).
 
