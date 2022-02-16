@@ -122,3 +122,7 @@ The second of the three options, which is generally referred to as “NSA“, in
 ![image](https://user-images.githubusercontent.com/99684438/154150031-4893340b-bbe8-4331-bb8f-40fec8449ab7.png)
 
 Figure. NSA and SA options for 5G deployment.
+
+_**Where we to use 4G components or 5G components?**_
+
+As a general rule, we use 4G components—particularly with respect to the Mobile Core, since that’s what’s available in open source today.
