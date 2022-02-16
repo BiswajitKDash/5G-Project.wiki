@@ -57,6 +57,6 @@ _**Keeping the user plane elements of the mobile core at the edge makes it possi
 
 ### RAN Slicing
 
-___**(A brief look back: [Read Chapter 2: Radio Transmission](https://5g.systemsapproach.org/primer.html#)**___
+**(A brief look back before going to RAN Slicing: [Read Chapter 2: Radio Transmission](https://5g.systemsapproach.org/primer.html#)**___
 
-___**The transmitter must receive feedback from every receiver to judge how to best utilize the wireless medium on their behalf. 3GPP specifies a Channel Quality Indicator (CQI) for this purpose, where in practice the receiver sends a CQI status report to the base station periodically (e.g., every millisecond in LTE). These CQI messages report the observed signal-to-noise ratio, which impacts the receiver’s ability to recover the data bits. The base station then uses this information to adapt how it allocates the available radio spectrum to the subscribers it is serving, as well as which coding and modulation scheme to employ. All of these decisions are made by the scheduler.)**___
+**The transmitter must receive feedback from every receiver to judge how to best utilize the wireless medium on their behalf. 3GPP specifies a Channel Quality Indicator (CQI) for this purpose, where in practice the receiver sends a CQI status report to the base station periodically (e.g., every millisecond in LTE). These CQI messages report the observed signal-to-noise ratio, which impacts the receiver’s ability to recover the data bits. _The base station then uses this information to adapt how it allocates the available radio spectrum to the subscribers it is serving, as well as which coding and modulation scheme to employ. All of these decisions are made by the scheduler._)**
