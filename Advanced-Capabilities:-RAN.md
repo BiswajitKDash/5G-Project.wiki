@@ -1,2 +1,31 @@
 # Advanced Capabilities: RAN 
 
+## Optimized Data Plane
+
+********Details can be read from [Optimized Data Plane](https://5g.systemsapproach.org/disaggregate.html#optimized-data-plane)********
+
+- Decoupling control and data code paths allows them to be optimized independently. data plane is analogous to the user plane.
+
+![image](https://user-images.githubusercontent.com/99684438/154358148-a42a0c37-db27-4d19-a562-daf573d49969.png)
+
+Figure 1. End-to-end disaggregated system, including Mobile Core and Split-RAN.
+
+- Organized according to the major subsystems: Mobile Core, Central Unit (CU), Distributed Unit (DU), and Radio Unit (RU). The figure also shows one possible mapping of these subsystems onto physical locations, with the first two co-located in a Central Office and the latter two co-located in a cell tower. As discussed earlier, other configurations are also possible.
+
+![image](https://user-images.githubusercontent.com/99684438/154358643-e04de0b7-9466-46d5-b076-d7c0cf40ea15.png)
+
+Figure 2. Implementing data plane elements of the User Plane in programmable switches.
+
+- Figure 2 shows why we disaggregated these components: it allows us to realize the three user plane elements (PGW-U, SGW-U, PDCP-U) in switching hardware. _**The important takeaway is that the RAN and Mobile Core user plane can be mapped directly onto an SDN-enabled data plane.**_
+- SDN-prescribed control/data plane disaggregation comes with an implied implementation strategy, namely, the use of a scalable and highly available Network Operating System (NOS). Like a traditional OS, a NOS sits between application programs (control apps) and the underlying hardware devices (whitebox switches), providing higher levels abstractions (e.g., network graph) to those applications, while hiding the low-level details of the underlying hardware. Here ONOS (Open Network Operating System) as an example NOS, where PGW-C, SGW-C, and PDCP-C are all realized as control applications running on top of ONOS.
+
+![image](https://user-images.githubusercontent.com/99684438/154358864-bf5f99ae-b4db-458d-b385-bc3c876a716a.png)
+
+Figure 3. Control Plane elements of the User Plane implemented as Control Applications running on an SDN Controller (e.g., ONOS).
+
+- Figure 3 shows one possible configuration in which the underlying switches are interconnected to form a leaf-spine fabric. Keep in mind that the linear sequence of switches implied by Figure 26 is logical, but that in _no way restricts the actual hardware to the same topology_. The reason we use a _**leaf-spine topology is related to our ultimate goal of building an edge cloud**_, and leaf-spine is the prototypical structure for such cloud-based clusters. _**The big takeaway is that the control plane components of the 5G overlay can be realized as control applications for an SDN-based underlay.**_
+
+***
+
+## Multi-Cloud
+
