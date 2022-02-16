@@ -49,4 +49,23 @@ Figure. Split-RAN hierarchy, with one CU serving multiple DUs, each of which ser
 - Midhaul then effectively serves the same purpose as the original backhaul, and the fronthaul is constrained by the predictable/low-latency requirements of the MAC stage’s real-time scheduler.
 - CU encompasses two functional blocks—the RRC and the PDCP—which lie on the RAN’s control plane and user plane, respectively. This separation is consistent with the idea of CUPS introduced Mobile core, and plays an increasingly important role when the RAN is implemented. **_Two parts are typically referred to as the CU-C and CU-U_**, respectively.
 
+***
 
+## 3. Software-Defined RAN
+- SD-RAN-implemented by SDN principles.
+- RRC from previous figure is partitioned into two sub-components: the one on the left provides a 3GPP-compliant way for the _RAN to interface to the Mobile Core’s control plane_, while the one on the right opens a new programmatic API for exerting software-based control over the pipeline that implements _the RAN user plane_.
+
+![image](https://user-images.githubusercontent.com/99684438/154336410-a4826c2b-76d8-47c1-b1d1-0fe1a11cdc43.png)
+
+Figure. RRC disaggregated into a Mobile Core facing control plane component and a Near-Real-Time Controller.
+
+- Left sub-component simply forwards control packets between the Mobile Core and the PDCP, providing a path over which the Mobile Core can communicate with the UE for control purposes.
+- right sub-component implements the core of the RRC’s control functionality. This component is commonly referred to as the **RAN Intelligent Controller (RIC)** in O-RAN architecture documents. The “_Near-Real Time_” qualifier indicates the RIC is part of 10-100ms control loop implemented in the CU, as opposed to the ~1ms control loop required by the MAC scheduler running in the DU.
+- All constituent parts of the RRC, plus the PDCP, form the CU.
+
+![image](https://user-images.githubusercontent.com/99684438/154337970-8bc593a2-a556-4471-88b1-1bdf4b9cf43f.png)
+
+Figure. Example set of control applications running on top of Near-Real-Time RAN Controller.
+
+- The Near-RT RIC implemented as an SDN Controller hosting a set of SDN control apps. 
+- The RIC maintains a RAN Network Information Base (R-NIB)–a common set of information that can be consumed by numerous control apps. The R-NIB includes _time-averaged CQI values _and other per-session state (e.g., GTP tunnel IDs, QCI values for the type of traffic), while the _MAC (as part of the DU) maintains the instantaneous CQI values required by the real-time scheduler_. The states of R-NIB can be found here: [R-NIB States](https://5g.systemsapproach.org/ran.html#fig-ran-controller)
