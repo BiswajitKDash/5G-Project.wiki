@@ -1,4 +1,5 @@
-_Acknowledgement: Note is taken from [5G Mobile Networks: A Systems Approach](https://5g.systemsapproach.org/cloud.html#)_
+_Acknowledgement: Note is taken from [5G Mobile Networks: A Systems Approach, By Larry L. Peterson and Oğuz Sunay](https://5g.systemsapproach.org/cloud.html#)_
+
 
 # Cloudification of Access
 
