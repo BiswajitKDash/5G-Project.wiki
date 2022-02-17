@@ -1,3 +1,6 @@
+_Acknowledgement: Note is taken from [5G Mobile Networks: A Systems Approach, By Larry L. Peterson and Oğuz Sunay
+](https://5g.systemsapproach.org/impl.html)_
+
 # Exemplar Implementation
 
 Details can be read from [Exemplar Implementation](https://5g.systemsapproach.org/impl.html#)
