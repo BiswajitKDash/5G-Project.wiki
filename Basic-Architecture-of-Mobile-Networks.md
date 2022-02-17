@@ -1,4 +1,4 @@
-**I will take a very brief note on cellular network, particularly on RAN, and CORE network of 4G and 5G.**
+**A brief note on cellular network, particularly on RAN, and CORE network of 4G and 5G.**
 Most of the information is taken from [**5G Mobile Networks: A Systems Approach, By-Larry Peterson and Oguz Sunay**](https://5g.systemsapproach.org/index.html)
 
 ***
