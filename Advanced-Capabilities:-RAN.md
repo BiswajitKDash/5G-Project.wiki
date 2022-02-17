@@ -60,3 +60,36 @@ _**Keeping the user plane elements of the mobile core at the edge makes it possi
 **(A brief look back before going to RAN Slicing: [Read Chapter 2: Radio Transmission](https://5g.systemsapproach.org/primer.html#)**___
 
 **The transmitter must receive feedback from every receiver to judge how to best utilize the wireless medium on their behalf. 3GPP specifies a Channel Quality Indicator (CQI) for this purpose, where in practice the receiver sends a CQI status report to the base station periodically (e.g., every millisecond in LTE). These CQI messages report the observed signal-to-noise ratio, which impacts the receiver’s ability to recover the data bits. _The base station then uses this information to adapt how it allocates the available radio spectrum to the subscribers it is serving, as well as which coding and modulation scheme to employ. All of these decisions are made by the scheduler._)**
+
+![image](https://user-images.githubusercontent.com/99684438/154532887-b47f770b-106f-4fa6-a57a-1a75ef9ef485.png)
+
+Figure. Scheduler allocating resource blocks to UEs.
+
+- The key to network slicing is to add a layer of indirection.
+
+![image](https://user-images.githubusercontent.com/99684438/154534688-b37dd3f3-1787-463d-8e53-350a665ffa8a.png)
+
+Figure. Wireless Hypervisor mapping virtual resource blocks to physical resource blocks.
+- Above figure, the idea is to perform a second mapping of Virtual RBs to Physical RBs. This sort of virtualization is common in resource allocators throughout computing systems because we want to separate how many resources are allocated to each user from the decision as to which physical resources are actually assigned. This virtual-to-physical mapping is performed by a layer typically known as a _**Hypervisor**_, and the important thing to keep in mind is that it is totally agnostic about which user’s segment is affected by each translation.
+
+![image](https://user-images.githubusercontent.com/99684438/154536384-82b1e8e3-be8b-47dc-90d8-247ae03aeb7e.png)
+
+Figure. Multiple schedulers running on top of wireless hypervisor.
+
+- Having decoupled the Virtual RBs from Physical RBs, it is now possible to define multiple Virtual RB sets (of varying sizes), each with its own scheduler.
+
+![image](https://user-images.githubusercontent.com/99684438/154536523-c71c4f39-7e78-46a4-9ef8-85e5095aeaa9.png)
+
+Figure. Centralized near-real-time control applications cooperating with distributed real-time RAN schedulers.
+
+- Going one level deeper in the implementation details, the real-time scheduler running in each DU receives high-level directives from the near-real-time scheduler running in the CU, and as depicted in Figure 32, the DUs follow these directives in making their scheduling decisions on a per-slice basis. A single RAN Slicing control application is responsible for the macro-scheduling decision by allocating resources among a set of slices. 
+
+In summary, the goal of RAN slicing is to programmatically create virtual RAN nodes (base stations) that operate on the same hardware and share the spectrum resources according to a given policy for different applications, services, users, and so on. Tying RAN slicing back to RAN disaggregation, one can imagine several possible configurations: all of which assume slices share the antennas and RF components, which is effectively the RU: (a) RAN slices share RU, DU, CU-U and CU-C; (b) RAN slices share RU and DU, but have their own CU-U and CU-C; (c) RAN slices share RU, CU-U and CU-C, but have their own DU; and (d) RAN slices share RU, but have their own DU, CU-U and CU-C.
+
+![image](https://user-images.githubusercontent.com/99684438/154536811-5f64039c-b326-4794-b610-038cc70a3c4e.png)
+
+Figure. Four possible configurations of a disaggregated RAN in support of RAN slicing.
+
+### Core Slicing
+
+Read from [Core Slicing](https://5g.systemsapproach.org/disaggregate.html#core-slicing)
