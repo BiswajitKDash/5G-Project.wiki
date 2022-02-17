@@ -1,3 +1,7 @@
+_Acknowledgement: Note is taken from [5G Mobile Networks: A Systems Approach, By Larry L. Peterson and Oğuz Sunay
+](https://5g.systemsapproach.org/disaggregate.html)_
+
+
 # Advanced Capabilities: RAN 
 ********Details can be read from [Advanced Capabilities](https://5g.systemsapproach.org/disaggregate.html#)********
 
