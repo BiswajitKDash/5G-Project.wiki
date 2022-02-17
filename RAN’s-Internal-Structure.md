@@ -1,3 +1,7 @@
+_Acknowledgement: Note is taken from [5G Mobile Networks: A Systems Approach, By Larry L. Peterson and Oğuz Sunay
+](https://5g.systemsapproach.org/disaggregate.html)_
+
+
 **In this page, we will talk about the RAN’s internal structure and how the RAN is transferring to 5G, how the structure dis-aggregated, distributed, and implemented.**
 
 ***
