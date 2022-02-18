@@ -24,13 +24,14 @@ $ `docker rmi <image name>`
 $ `docker pull <image name>`
 - only pulls the image and store it the host, but not runs in a container
 
-$ `docker run hello-image` command existed instantly as it only runs the image and there is nothing to do. we can hold it like using
+$ `docker run hello-image` command existed instantly as it only runs the image and there is nothing to do. We can hold it like using
 $ `docker run hello-image sleep 5`  it will sleep 5 sec and the exited.
 
 $ `docker exec <container name>`
 - executing a command on a running container to see what is inside the container
 
-- Run command with attach and detach mode
+Run command with attach and detach mode
+
 $ `docker run <container name>`
 - will run the command in attach mode, which means it will show the work progress in CLI live
 
