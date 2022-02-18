@@ -13,6 +13,18 @@ $ `sudo usermod -aG docker $USER`
 
 Here, in the place of user we need put our user name. Get user name by using $ `whoami` command. then put that user name as `${username}` in the place of $USER.
 
+**IMPORTANT: Log out and log back in so that your group membership is re-evaluated.**
+- Restart the docker daemon
+
+$ `sudo service docker restart`
+
+If you are on _**Ubuntu 14.04-15.10**_, use docker.io instead:
+
+$ `sudo service docker.io restart`
+
+***
+
+
 $ `docker run `
 - will run a container of an image
 
@@ -50,5 +62,3 @@ $ `docker run <container name>`
 
 $ `docker run -d <container name>`
 - will run the command in detach mode, which means it will work behind the scree and will promptly shows the CLI to execute another command
-
-
