@@ -1,5 +1,18 @@
 # Docker: Necessary Commands
 
+**Run Docker without sudo**
+-To create the docker group and add your user:
+
+Create the docker group.
+
+$ `sudo groupadd docker`
+
+Add your user to the docker group.
+
+$ `sudo usermod -aG docker $USER`
+
+Here, in the place of user we need put our user name. Get user name by using $ `whoami` command. then put that user name as `${username}` in the place of $USER.
+
 $ `docker run `
 - will run a container of an image
 
