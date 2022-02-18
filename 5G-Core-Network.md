@@ -49,7 +49,8 @@ $ `git rebase origin/master`
 
 - Synchronize all git submodules
 
-$ `./scripts/syncComponents.sh --nrf-branch develop --amf-branch develop \`
+```shell
+./scripts/syncComponents.sh --nrf-branch develop --amf-branch develop \
 
                               --smf-branch develop --spgwu-tiny-branch develop \
 
@@ -58,9 +59,16 @@ $ `./scripts/syncComponents.sh --nrf-branch develop --amf-branch develop \`
                               --udr-branch develop --upf-vpp-branch develop \
 
                               --nssf-branch develop
+```
 
 
 ![image](https://user-images.githubusercontent.com/99684438/154722139-c20a91cf-9200-4edc-8fcd-b40549203ff5.png)
 
-$ docker build --target oai-amf --tag oai-amf:latest --file component/oai-amf/docker/Dockerfile.amf.ubuntu18 component/oai-amf
+
+***
+
+## 2. Build AMF Image
+- On a Ubuntu 18.04 Host
+
+$ ```docker build --target oai-amf --tag oai-amf:latest --file component/oai-amf/docker/Dockerfile.amf.ubuntu18 component/oai-amf```
 
